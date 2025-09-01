@@ -1,0 +1,45 @@
+.header {
+  background-color: rgb(217, 227, 230);
+  text-align: center;
+  padding: 20px;
+}
+
+.container {
+  border: 1px solid black;
+  padding: 7vw;
+  margin: 10px;
+  text-align: center;
+}
+
+.greetButton {
+  background-color: blue;
+  color: white;
+  padding: 10px 20px;
+  border: none;
+  cursor: pointer;
+  border-radius: 5px;
+}
+
+input {
+  padding: 10px;
+  margin: 10px;
+  border: 1px solid black;
+  border-radius: 5px;
+}
+
+.colorContainer {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr 1fr;
+  justify-content: center;
+  gap: 20px;
+  align-items: center;
+  margin: 20px 0;
+}
+
+.greetForm {
+    display: flex;
+    
+justify-content: center;
+  align-items: center;
+  margin: 20px 0;
+}
